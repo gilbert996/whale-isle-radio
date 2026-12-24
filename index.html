@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08233c">
+<meta name="description" content="有一头鲸，搁浅在了夜空。转动收音机，收集四段声音，把海播给它听。">
+<title>鲸屿电台 · Whale Isle Radio</title>
+<link rel="icon" href="assets/fin.svg" type="image/svg+xml">
+<link rel="preload" href="assets/night.webp" media="(min-aspect-ratio: 1/1)" as="image">
+<link rel="preload" href="assets/phone.webp" media="(max-aspect-ratio: 1/1)" as="image">
+<link rel="preload" href="assets/whale.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="isle.css">
+</head>
+<body data-page="home">
+<div id="world" aria-hidden="true">
+  <div id="photos"><div class="scene shown" data-id="0"><div class="plate" style="background-image:url('assets/night.webp');--x:46%"></div></div></div>
+  <div class="veil"></div>
+  <canvas id="air"></canvas>
+</div>
+<div id="shell">
+  <header>
+    <button id="logo" aria-label="回到封面" title="回到封面" data-act="home">
+      <svg viewBox="0 0 68 50" fill="none" aria-hidden="true"><path d="M34 31C24 14 10 25 2 5c13 7 24-3 32 13C42 2 53 12 66 5 58 25 44 14 34 31Z" fill="currentColor"/>
+      <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M8 33q6 5 13 0t13 0 13 0 13 0M18 41q5-3 11 0t11 0 11 0"/></g></svg>
+      <span>WHALE ISLE<small>R A D I O</small></span>
+    </button>
+    <nav aria-label="电台工具"></nav>
+  </header>
+  <main tabindex="-1" id="view"></main>
+</div>
+<dialog id="popup" aria-labelledby="popTitle"><div id="paper"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<noscript>请用允许 JavaScript 的浏览器打开鲸屿电台。</noscript>
+<script src="island.js"></script>
+<script src="sound.js"></script>
+<script src="sky.js"></script>
+<script src="story.js"></script>
+<script src="studio.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
